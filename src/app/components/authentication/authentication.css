@@ -26,6 +26,11 @@
   z-index: 2000;
 }
 
+.open-btn {
+  all: unset;
+  cursor: pointer
+}
+
 .close-btn {
   position: absolute;
   top: 12px;
