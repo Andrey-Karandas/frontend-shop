@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
-import { Basket } from "../basket/basket";
+import { Basket } from "@app/components/basket/basket";
+import { Authentication } from '@app/components/authentication/authentication';
 
 @Component({
-  imports: [Basket],
+  imports: [Basket, Authentication],
   selector: 'app-header',
   styleUrl: './header.css',
   templateUrl: './header.html',

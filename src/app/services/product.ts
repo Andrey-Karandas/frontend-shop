@@ -1,15 +1,8 @@
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
+import { Product } from '@app/models/product';
 
-export interface Product {
-  id: number;
-  name: string;
-  price: number;
-  unitInStock: number;
-  imageUrl: string;
-  discount: number;
-}
 
 @Injectable({providedIn: 'root'})
 export class ProductService {

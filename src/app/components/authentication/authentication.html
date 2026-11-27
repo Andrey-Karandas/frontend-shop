@@ -1,0 +1,56 @@
+<button (click)="openAuthModal()" type="button">
+  <img src="assets/svg/account.svg" alt="account">
+</button>
+
+@if(isAuthModalOpen) {
+<div class="modal">
+  <div (click)="closeAuthModal()" class="modal-overlay"></div>
+  <div class="modal-container">
+    <button (click)="closeAuthModal()" class="close-btn" type="button" aria-label="Закрити">×</button>
+
+    <div class="tabs">
+      <button class="tab" type="button">Вхід</button>
+      <button class="tab active" type="button">Реєстрація</button>
+    </div>
+
+    <form class="form" (ngSubmit)="onSubmit()">
+      <div class="field">
+        <label>Прізвище</label>
+        <input [formField]="registerForm.lastName" type="text" />
+      </div>
+
+      <div class="field">
+        <label>Ім'я</label>
+        <input [formField]="registerForm.firstName" type="text" />
+      </div>
+
+      <div class="field">
+        <label>По батькові</label>
+        <input [formField]="registerForm.middleName" type="text" />
+      </div>
+
+      <div class="field">
+        <label>Телефон</label>
+        <input [formField]="registerForm.phoneNumber" type="tel" />
+      </div>
+
+      <div class="field">
+        <label>E-mail</label>
+        <input [formField]="registerForm.email" type="email" />
+      </div>
+
+      <div class="field">
+        <label>Пароль</label>
+        <input [formField]="registerForm.password" type="password" />
+      </div>
+
+      <div class="field">
+        <label>Підтвердження пароля</label>
+        <input type="password" />
+      </div>
+
+      <button type="submit" class="submit-btn">Зареєструватися</button>
+    </form>
+  </div>
+</div>
+}

@@ -1,5 +1,6 @@
 import { Component, OnInit, signal } from '@angular/core';
-import { ProductService, Product } from '../../services/product';
+import { Product } from '@app/models/product';
+import { ProductService } from '@app/services/product'
 
 @Component({
   imports: [],
